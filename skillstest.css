@@ -1,0 +1,199 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    min-height: 45px;
+    padding: 5px 15px;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+}
+
+.school-logo {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: white;
+    color: #1766a5;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.nav-link {
+    font-size: 13px;
+}
+
+.main-container {
+    min-height: 100vh;
+    padding: 25px 0 40px;
+    background-image:
+        linear-gradient(rgba(0, 65, 120, 0.25), rgba(0, 65, 120, 0.25)),
+        url("https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/38df9671-1633-4828-b705-5972dadf6a57/OBMC+Quadrangle+2.jpg?format=1000w");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.page-heading {
+    color: white;
+    padding: 5px 15px 15px;
+}
+
+.heading-logo {
+    width: 42px;
+    height: 42px;
+    margin: 0 auto 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background-color: white;
+    color: #1766a5;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.page-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.page-heading p {
+    font-size: 11px;
+    margin-bottom: 0;
+}
+
+.form-container {
+    max-width: 850px;
+    background-color: rgba(255, 255, 255, 0.82);
+    padding: 15px 20px;
+    border-radius: 5px;
+}
+
+.form-section {
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid rgba(100, 100, 100, 0.2);
+}
+
+.form-section h2 {
+    font-size: 14px;
+    font-weight: bold;
+    color: #174e79;
+    margin-bottom: 10px;
+}
+
+.form-label {
+    font-size: 11px;
+    margin-bottom: 3px;
+    color: #333;
+}
+
+.form-control,
+.form-select {
+    font-size: 11px;
+    min-height: 29px;
+    padding: 4px 8px;
+    border-radius: 3px;
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.form-check {
+    margin-bottom: 4px;
+}
+
+.form-check-label {
+    font-size: 11px;
+}
+
+.form-check-input {
+    cursor: pointer;
+}
+
+.submit-section {
+    padding: 5px 0 10px;
+}
+
+.btn-primary {
+    background-color: #087acb;
+    border-color: #087acb;
+    border-radius: 3px;
+    font-size: 11px;
+    padding: 7px 15px;
+}
+
+.btn-primary:hover {
+    background-color: #075b9b;
+    border-color: #075b9b;
+}
+
+.footer {
+    background-color: #123b5a;
+    color: white;
+    padding: 10px;
+    font-size: 10px;
+}
+
+.footer p {
+    margin: 2px;
+}
+
+@media (max-width: 576px) {
+
+    .main-container {
+        padding: 20px 0 30px;
+        background-attachment: scroll;
+    }
+
+    .page-heading {
+        padding: 10px 15px 15px;
+    }
+
+    .page-heading h1 {
+        font-size: 21px;
+        line-height: 1.4;
+    }
+
+    .page-heading p {
+        font-size: 10px;
+    }
+
+    .form-container {
+        width: 92%;
+        padding: 12px;
+    }
+
+    .form-section h2 {
+        font-size: 13px;
+    }
+
+    .form-label,
+    .form-check-label {
+        font-size: 10px;
+    }
+
+    .form-control,
+    .form-select {
+        font-size: 11px;
+        min-height: 32px;
+    }
+
+    .footer {
+        font-size: 9px;
+    }
+
+}
